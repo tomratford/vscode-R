@@ -1079,6 +1079,7 @@ export async function getTableHtml(webview: Webview, file: string | undefined, t
                 filter: true,
                 width: 100,
                 minWidth: 50,
+                cellDataType: false,
                 filterParams: {
                     buttons: ['reset', 'apply']
                 }
